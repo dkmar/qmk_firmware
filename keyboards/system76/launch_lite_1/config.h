@@ -41,7 +41,7 @@ We could use one shot to allow releasing caps before the key, but we should just
 // -----------------------------------------------
 // disable oneshot_tap_toggle. all the internal uses of this check for > 1 before entering.
 #define ONESHOT_TAP_TOGGLE 0
-#define ONESHOT_TIMEOUT 2500
+#define ONESHOT_TIMEOUT 550 // used to be 2500 surely we dont need all that?
 #define BOTH_SHIFTS_TURNS_ON_CAPS_WORD
 
 /*
@@ -112,3 +112,6 @@ We could use one shot to allow releasing caps before the key, but we should just
 #define SYSTEM76_EC_EEPROM_ADDR (DYNAMIC_KEYMAP_MACRO_EEPROM_ADDR + DYNAMIC_KEYMAP_MACRO_EEPROM_SIZE)
 #define SYSTEM76_EC_EEPROM_SIZE (EEPROM_SIZE - SYSTEM76_EC_EEPROM_ADDR)
 // } System76 EC
+
+#define RGB_MATRIX_LED_FLUSH_LIMIT 500  // Update every 500ms (2 Hz) - static color doesn't need frequent updates
+// #define DEBUG_MATRIX_SCAN_RATE
