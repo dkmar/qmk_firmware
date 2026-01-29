@@ -149,7 +149,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
 // tapping term timeout
 uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
-        case LCAG_T(KC_ESC):
+        case RCAG_T(KC_ESC):
         case OSL(2):
             return 0;
         case OSM(MOD_LCTL): case OSM(MOD_RGUI):
@@ -162,7 +162,7 @@ uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
 // cant remember why we did this. does it really make recognition faster? yeah it means that u can do tap term as 0 and still get a tap if you dont press anything else.
 bool get_retro_tapping(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
-        case LCAG_T(KC_ESC):
+        case RCAG_T(KC_ESC):
         case OSL(2):
             return true;
         default:
