@@ -145,6 +145,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     return true;
 }
 
+// Note: these is now a Speculative Hold feature that does this whole "send hold immediately, undo if we want tap" behavior that we emulate with tap term 0 + retro tap. https://docs.qmk.fm/ChangeLog/20251130#speculative-hold-option-for-mod-taps-hold-mods-instantly-while-unsettled-25572
 // tapping term timeout
 uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
